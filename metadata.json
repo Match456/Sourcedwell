@@ -1,0 +1,6 @@
+{
+  "name": "Sourcedwell",
+  "description": "Curated CJ Dropshipping winning products, unit economics breakdowns, and fulfillment workflows for independent ecommerce merchants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
